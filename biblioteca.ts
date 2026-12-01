@@ -32,5 +32,23 @@ function prestarLibro(id: number): void {
 
 // ALUMNO 4: Devolver un libro
 function devolverLibro(id: number): void {
-  // Tu código aquí
+  const libro = libros.find(l => l.id === id);
+
+  if (!libro) {
+    console.log(`No existe ningún libro con ID ${id}.`);
+    return;
+  }
+
+  if (libro.disponible) {
+    console.log(`El libro "${libro.titulo}" no está prestado.`);
+    return;
+  }
+
+  libro.disponible = true;
+
+  if (prestamosActivos > 0) {
+    prestamosActivos--;
+  }
+
+  console.log(`Has devuelto "${libro.titulo}". Préstamos activos: ${prestamosActivos}.`);
 }
