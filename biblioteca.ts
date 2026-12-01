@@ -22,7 +22,7 @@ function mostrarLibros(): void {
 
 // ALUMNO 2: Buscar un libro por su título
 function buscarLibro(titulo: string): Libro | undefined {
-  // Tu código aquí
+  return libros.find(libro => libro.titulo.toLowerCase() === titulo.toLowerCase());
 }
 
 // ALUMNO 3: Prestar un libro
@@ -34,3 +34,4 @@ function prestarLibro(id: number): void {
 function devolverLibro(id: number): void {
   // Tu código aquí
 }
+
