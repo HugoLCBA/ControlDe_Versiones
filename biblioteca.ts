@@ -20,10 +20,6 @@ function mostrarLibros(): void {
   // Tu código aquí
 }
 
-// ALUMNO 2: Buscar un libro por su título
-function buscarLibro(titulo: string): Libro | undefined {
-  // Tu código aquí
-}
 
 // ALUMNO 3: Prestar un libro
 function prestarLibro(id: number): void {
@@ -50,5 +46,6 @@ function devolverLibro(id: number): void {
     prestamosActivos--;
   }
 
-  console.log(`Has devuelto "${libro.titulo}". Préstamos activos: ${prestamosActivos}.`);
+  console.log(`Has devuelto "${libro.titulo}".`);
+  console.log(`Préstamos activos: ${prestamosActivos}.`);
 }
