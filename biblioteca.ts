@@ -18,7 +18,15 @@ let prestamosActivos = 0;
 
 // ALUMNO 1: Mostrar todos los libros
 function mostrarLibros(): void {
-  // Tu código aquí
+  libros.forEach((libro) => {
+    console.log(
+      "ID: " + libro.id +
+      ", Título: " + libro.titulo +
+      ", Autor: " + libro.autor +
+      ", Disponible: " + libro.disponible +
+      ", Categoría: " + libro.categoria
+    );
+  });
 }
 
 // ALUMNO 2: Buscar un libro por su título
